@@ -1,0 +1,39 @@
+.Headphones{
+    display: flex;
+    justify-content: space-between;
+}
+
+.brand-logo{
+    display: flex;
+    justify-content: space-between;
+}
+
+.center{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+    color:blueviolet;
+}
+.hp{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color:blueviolet;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.card-image{
+    display: flex;
+    justify-content: space-between;
+}
+.d{
+  display: flex;
+    justify-content: space-between;   
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    font-family:'Times New Roman', Times, serif;
+}
